@@ -1,0 +1,74 @@
+{
+  "$comment": "Formules d'accords. intervals : degrés depuis la fondamentale. optional : degrés omissibles sur guitare (voicings à 4-6 cordes). aliases : suffixes acceptés en saisie (sensibles à la casse : M7 = maj7, m7 = mineur 7).",
+  "families": [
+    { "id": "major", "nameFr": "Majeurs", "nameEn": "Major" },
+    { "id": "minor", "nameFr": "Mineurs", "nameEn": "Minor" },
+    { "id": "dominant7", "nameFr": "Septièmes", "nameEn": "Dominant 7th" },
+    { "id": "major7", "nameFr": "Majeurs septièmes", "nameEn": "Major 7th" },
+    { "id": "minor7", "nameFr": "Mineurs septièmes", "nameEn": "Minor 7th" },
+    { "id": "sixth", "nameFr": "Sixtes", "nameEn": "Sixth" },
+    { "id": "ninth", "nameFr": "Neuvièmes", "nameEn": "Ninth" },
+    { "id": "eleventh", "nameFr": "Onzièmes", "nameEn": "Eleventh" },
+    { "id": "thirteenth", "nameFr": "Treizièmes", "nameEn": "Thirteenth" },
+    { "id": "sus2", "nameFr": "Sus2", "nameEn": "Sus2" },
+    { "id": "sus4", "nameFr": "Sus4", "nameEn": "Sus4" },
+    { "id": "add9", "nameFr": "Add9", "nameEn": "Add9" },
+    { "id": "diminished", "nameFr": "Diminués", "nameEn": "Diminished" },
+    { "id": "half-diminished", "nameFr": "Semi-diminués", "nameEn": "Half-diminished" },
+    { "id": "augmented", "nameFr": "Augmentés", "nameEn": "Augmented" },
+    { "id": "power", "nameFr": "Accords de puissance", "nameEn": "Power chords" },
+    { "id": "altered", "nameFr": "Accords altérés", "nameEn": "Altered" }
+  ],
+  "formulas": [
+    { "id": "major", "suffix": "", "aliases": ["", "maj", "M", "major", "Maj"], "nameFr": "majeur", "nameEn": "major", "family": "major", "intervals": ["1", "3", "5"], "optional": [], "popular": true },
+    { "id": "minor", "suffix": "m", "aliases": ["m", "min", "-", "mi", "minor"], "nameFr": "mineur", "nameEn": "minor", "family": "minor", "intervals": ["1", "b3", "5"], "optional": [], "popular": true },
+    { "id": "5", "suffix": "5", "aliases": ["5", "(no3)", "no3"], "nameFr": "quinte (power chord)", "nameEn": "power chord", "family": "power", "intervals": ["1", "5"], "optional": [], "popular": true },
+
+    { "id": "7", "suffix": "7", "aliases": ["7", "dom7"], "nameFr": "septième", "nameEn": "dominant seventh", "family": "dominant7", "intervals": ["1", "3", "5", "b7"], "optional": ["5"], "popular": true },
+    { "id": "maj7", "suffix": "maj7", "aliases": ["maj7", "M7", "Maj7", "ma7", "Δ", "Δ7", "7M", "j7"], "nameFr": "majeur 7", "nameEn": "major seventh", "family": "major7", "intervals": ["1", "3", "5", "7"], "optional": ["5"], "popular": true },
+    { "id": "m7", "suffix": "m7", "aliases": ["m7", "min7", "-7", "mi7"], "nameFr": "mineur 7", "nameEn": "minor seventh", "family": "minor7", "intervals": ["1", "b3", "5", "b7"], "optional": ["5"], "popular": true },
+    { "id": "mMaj7", "suffix": "m(maj7)", "aliases": ["m(maj7)", "mMaj7", "mmaj7", "mM7", "m7M", "-maj7", "-Δ7", "mΔ7", "minmaj7"], "nameFr": "mineur majeur 7", "nameEn": "minor major seventh", "family": "minor7", "intervals": ["1", "b3", "5", "7"], "optional": ["5"] },
+
+    { "id": "6", "suffix": "6", "aliases": ["6", "maj6", "M6", "add6"], "nameFr": "sixte", "nameEn": "sixth", "family": "sixth", "intervals": ["1", "3", "5", "6"], "optional": [] },
+    { "id": "m6", "suffix": "m6", "aliases": ["m6", "min6", "-6"], "nameFr": "mineur 6", "nameEn": "minor sixth", "family": "sixth", "intervals": ["1", "b3", "5", "6"], "optional": [] },
+    { "id": "6/9", "suffix": "6/9", "aliases": ["6/9", "69", "6add9"], "nameFr": "6/9", "nameEn": "six-nine", "family": "sixth", "intervals": ["1", "3", "5", "6", "9"], "optional": ["5"] },
+    { "id": "m6/9", "suffix": "m6/9", "aliases": ["m6/9", "m69", "-69"], "nameFr": "mineur 6/9", "nameEn": "minor six-nine", "family": "sixth", "intervals": ["1", "b3", "5", "6", "9"], "optional": ["5"] },
+
+    { "id": "9", "suffix": "9", "aliases": ["9", "dom9"], "nameFr": "neuvième", "nameEn": "dominant ninth", "family": "ninth", "intervals": ["1", "3", "5", "b7", "9"], "optional": ["5"] },
+    { "id": "maj9", "suffix": "maj9", "aliases": ["maj9", "M9", "Δ9", "9M"], "nameFr": "majeur 9", "nameEn": "major ninth", "family": "ninth", "intervals": ["1", "3", "5", "7", "9"], "optional": ["5"] },
+    { "id": "m9", "suffix": "m9", "aliases": ["m9", "min9", "-9"], "nameFr": "mineur 9", "nameEn": "minor ninth", "family": "ninth", "intervals": ["1", "b3", "5", "b7", "9"], "optional": ["5"] },
+
+    { "id": "11", "suffix": "11", "aliases": ["11", "dom11"], "nameFr": "onzième", "nameEn": "dominant eleventh", "family": "eleventh", "intervals": ["1", "3", "5", "b7", "9", "11"], "optional": ["3", "5", "9"], "$note": "La tierce est usuellement omise (frottement 3/11)." },
+    { "id": "m11", "suffix": "m11", "aliases": ["m11", "min11", "-11"], "nameFr": "mineur 11", "nameEn": "minor eleventh", "family": "eleventh", "intervals": ["1", "b3", "5", "b7", "9", "11"], "optional": ["5", "9"] },
+    { "id": "maj7#11", "suffix": "maj7#11", "aliases": ["maj7#11", "M7#11", "Δ#11", "maj7(#11)"], "nameFr": "majeur 7 quarte augmentée", "nameEn": "major seventh sharp eleven", "family": "eleventh", "intervals": ["1", "3", "5", "7", "#11"], "optional": ["5"] },
+    { "id": "add11", "suffix": "add11", "aliases": ["add11", "add4"], "nameFr": "add11", "nameEn": "add eleven", "family": "eleventh", "intervals": ["1", "3", "5", "11"], "optional": [] },
+
+    { "id": "13", "suffix": "13", "aliases": ["13", "dom13"], "nameFr": "treizième", "nameEn": "dominant thirteenth", "family": "thirteenth", "intervals": ["1", "3", "5", "b7", "9", "13"], "optional": ["5", "9"], "$note": "La onzième (note à éviter) n'est pas incluse, conformément à l'usage." },
+    { "id": "maj13", "suffix": "maj13", "aliases": ["maj13", "M13", "Δ13"], "nameFr": "majeur 13", "nameEn": "major thirteenth", "family": "thirteenth", "intervals": ["1", "3", "5", "7", "9", "13"], "optional": ["5", "9"] },
+    { "id": "m13", "suffix": "m13", "aliases": ["m13", "min13", "-13"], "nameFr": "mineur 13", "nameEn": "minor thirteenth", "family": "thirteenth", "intervals": ["1", "b3", "5", "b7", "9", "11", "13"], "optional": ["5", "9", "11"] },
+
+    { "id": "sus2", "suffix": "sus2", "aliases": ["sus2", "2"], "nameFr": "sus2", "nameEn": "suspended second", "family": "sus2", "intervals": ["1", "2", "5"], "optional": [], "popular": true },
+    { "id": "7sus2", "suffix": "7sus2", "aliases": ["7sus2"], "nameFr": "7sus2", "nameEn": "seventh suspended second", "family": "sus2", "intervals": ["1", "2", "5", "b7"], "optional": ["5"] },
+    { "id": "sus4", "suffix": "sus4", "aliases": ["sus4", "sus", "4"], "nameFr": "sus4", "nameEn": "suspended fourth", "family": "sus4", "intervals": ["1", "4", "5"], "optional": [], "popular": true },
+    { "id": "7sus4", "suffix": "7sus4", "aliases": ["7sus4", "7sus", "7(sus4)"], "nameFr": "7sus4", "nameEn": "seventh suspended fourth", "family": "sus4", "intervals": ["1", "4", "5", "b7"], "optional": ["5"] },
+    { "id": "9sus4", "suffix": "9sus4", "aliases": ["9sus4", "9sus"], "nameFr": "9sus4", "nameEn": "ninth suspended fourth", "family": "sus4", "intervals": ["1", "4", "5", "b7", "9"], "optional": ["5"] },
+
+    { "id": "add9", "suffix": "add9", "aliases": ["add9", "add2", "(add9)"], "nameFr": "add9", "nameEn": "add nine", "family": "add9", "intervals": ["1", "3", "5", "9"], "optional": [] },
+    { "id": "madd9", "suffix": "madd9", "aliases": ["madd9", "m(add9)", "-add9", "madd2"], "nameFr": "mineur add9", "nameEn": "minor add nine", "family": "add9", "intervals": ["1", "b3", "5", "9"], "optional": [] },
+
+    { "id": "dim", "suffix": "dim", "aliases": ["dim", "°", "o", "mb5", "m(b5)"], "nameFr": "diminué", "nameEn": "diminished", "family": "diminished", "intervals": ["1", "b3", "b5"], "optional": [] },
+    { "id": "dim7", "suffix": "dim7", "aliases": ["dim7", "°7", "o7"], "nameFr": "septième diminuée", "nameEn": "diminished seventh", "family": "diminished", "intervals": ["1", "b3", "b5", "bb7"], "optional": [] },
+    { "id": "m7b5", "suffix": "m7b5", "aliases": ["m7b5", "ø", "ø7", "-7b5", "m7(b5)", "min7b5"], "nameFr": "semi-diminué", "nameEn": "half-diminished", "family": "half-diminished", "intervals": ["1", "b3", "b5", "b7"], "optional": [] },
+
+    { "id": "aug", "suffix": "aug", "aliases": ["aug", "+", "#5", "(#5)", "+5"], "nameFr": "augmenté", "nameEn": "augmented", "family": "augmented", "intervals": ["1", "3", "#5"], "optional": [] },
+    { "id": "aug7", "suffix": "7#5", "aliases": ["7#5", "aug7", "+7", "7+5", "7(#5)", "7+"], "nameFr": "septième quinte augmentée", "nameEn": "augmented seventh", "family": "augmented", "intervals": ["1", "3", "#5", "b7"], "optional": [] },
+    { "id": "augMaj7", "suffix": "maj7#5", "aliases": ["maj7#5", "+maj7", "augmaj7", "Δ#5", "maj7(#5)", "M7#5"], "nameFr": "majeur 7 quinte augmentée", "nameEn": "augmented major seventh", "family": "augmented", "intervals": ["1", "3", "#5", "7"], "optional": [] },
+
+    { "id": "7b5", "suffix": "7b5", "aliases": ["7b5", "7(b5)", "7-5"], "nameFr": "septième quinte diminuée", "nameEn": "seventh flat five", "family": "altered", "intervals": ["1", "3", "b5", "b7"], "optional": [] },
+    { "id": "7b9", "suffix": "7b9", "aliases": ["7b9", "7(b9)", "7-9"], "nameFr": "septième neuvième mineure", "nameEn": "seventh flat nine", "family": "altered", "intervals": ["1", "3", "5", "b7", "b9"], "optional": ["5"] },
+    { "id": "7#9", "suffix": "7#9", "aliases": ["7#9", "7(#9)", "7+9"], "nameFr": "septième neuvième augmentée", "nameEn": "seventh sharp nine", "family": "altered", "intervals": ["1", "3", "5", "b7", "#9"], "optional": ["5"] },
+    { "id": "7#11", "suffix": "7#11", "aliases": ["7#11", "7(#11)"], "nameFr": "septième onzième augmentée", "nameEn": "seventh sharp eleven", "family": "altered", "intervals": ["1", "3", "5", "b7", "#11"], "optional": ["5"] },
+    { "id": "7b13", "suffix": "7b13", "aliases": ["7b13", "7(b13)"], "nameFr": "septième treizième mineure", "nameEn": "seventh flat thirteen", "family": "altered", "intervals": ["1", "3", "5", "b7", "b13"], "optional": ["5"] },
+    { "id": "7alt", "suffix": "7alt", "aliases": ["7alt", "alt"], "nameFr": "septième altérée", "nameEn": "altered dominant", "family": "altered", "intervals": ["1", "3", "b7", "#9", "b13"], "optional": [], "$note": "Voicing de référence 1-3-b7-#9-b13 ; « alt » autorise aussi b9, #11/b5, #5 selon le contexte." }
+  ]
+}

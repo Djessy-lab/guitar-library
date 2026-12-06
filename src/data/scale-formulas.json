@@ -1,0 +1,19 @@
+{
+  "$comment": "Formules de gammes et modes, en intervalles depuis la tonique.",
+  "scales": [
+    { "id": "major", "nameFr": "Majeure", "nameEn": "Major", "group": "major", "intervals": ["1", "2", "3", "4", "5", "6", "7"] },
+    { "id": "natural-minor", "nameFr": "Mineure naturelle", "nameEn": "Natural minor", "group": "minor", "intervals": ["1", "2", "b3", "4", "5", "b6", "b7"] },
+    { "id": "harmonic-minor", "nameFr": "Mineure harmonique", "nameEn": "Harmonic minor", "group": "minor", "intervals": ["1", "2", "b3", "4", "5", "b6", "7"] },
+    { "id": "melodic-minor", "nameFr": "Mineure mélodique", "nameEn": "Melodic minor (ascending)", "group": "minor", "intervals": ["1", "2", "b3", "4", "5", "6", "7"] },
+    { "id": "major-pentatonic", "nameFr": "Pentatonique majeure", "nameEn": "Major pentatonic", "group": "pentatonic", "intervals": ["1", "2", "3", "5", "6"] },
+    { "id": "minor-pentatonic", "nameFr": "Pentatonique mineure", "nameEn": "Minor pentatonic", "group": "pentatonic", "intervals": ["1", "b3", "4", "5", "b7"] },
+    { "id": "blues", "nameFr": "Blues", "nameEn": "Blues", "group": "pentatonic", "intervals": ["1", "b3", "4", "b5", "5", "b7"] },
+    { "id": "ionian", "nameFr": "Ionien", "nameEn": "Ionian", "group": "mode", "intervals": ["1", "2", "3", "4", "5", "6", "7"] },
+    { "id": "dorian", "nameFr": "Dorien", "nameEn": "Dorian", "group": "mode", "intervals": ["1", "2", "b3", "4", "5", "6", "b7"] },
+    { "id": "phrygian", "nameFr": "Phrygien", "nameEn": "Phrygian", "group": "mode", "intervals": ["1", "b2", "b3", "4", "5", "b6", "b7"] },
+    { "id": "lydian", "nameFr": "Lydien", "nameEn": "Lydian", "group": "mode", "intervals": ["1", "2", "3", "#4", "5", "6", "7"] },
+    { "id": "mixolydian", "nameFr": "Mixolydien", "nameEn": "Mixolydian", "group": "mode", "intervals": ["1", "2", "3", "4", "5", "6", "b7"] },
+    { "id": "aeolian", "nameFr": "Éolien", "nameEn": "Aeolian", "group": "mode", "intervals": ["1", "2", "b3", "4", "5", "b6", "b7"] },
+    { "id": "locrian", "nameFr": "Locrien", "nameEn": "Locrian", "group": "mode", "intervals": ["1", "b2", "b3", "4", "b5", "b6", "b7"] }
+  ]
+}
